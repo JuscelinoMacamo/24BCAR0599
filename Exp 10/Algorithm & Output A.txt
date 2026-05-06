@@ -1,0 +1,46 @@
+ALGORITHM
+
+Step 1: Start the program
+Step 2: Import the pandas library
+Step 3: Load the dataset using read_csv()
+Step 4: Display first few rows using head()
+Step 5: Display dataset information using info()
+Step 6: Check for missing values using isnull()
+Step 7: Handle missing values:
+Step 8: Fill with mean OR
+Step 9: Remove missing rows
+Step 10: Remove duplicate records using drop_duplicates()
+Step 11: Display statistical summary using describe()
+Step 12: Display column names
+
+
+OUTPUT
+
+First 5 rows:
+   Age   Salary   Experience
+0  25   30000    2
+1  30   40000    5
+2  NaN  50000    7
+3  28   NaN      4
+4  35   60000    10
+
+Dataset Info:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 5 entries
+Data columns (total 3 columns):
+Age, Salary, Experience
+
+Missing Values:
+Age           1
+Salary        1
+Experience    0
+
+Statistical Summary:
+            Age      Salary   Experience
+count      5.0      5.0        5.0
+mean      29.5    45000       5.6
+min       25.0    30000       2.0
+max       35.0    60000      10.0
+
+Columns in dataset:
+Index(['Age', 'Salary', 'Experience'], dtype='object')

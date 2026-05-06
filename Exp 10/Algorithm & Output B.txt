@@ -1,0 +1,41 @@
+ALGORITHM
+
+Step 1: Start the program
+Step 2: Import pandas and matplotlib libraries
+Step 3: Load dataset using read_csv()
+Step 4: Create a Line Plot using plot()
+Step 5: Display the graph using show()
+Step 6: Create a Bar Chart using plot(kind='bar')
+Step 7: Display the graph
+Step 8: Create a Histogram using hist()
+Step 9: Display the graph
+Step 10: Create a Scatter Plot using scatter()
+Step 11: Display the graph
+Step 12: Stop the program
+
+
+OUTPUT
+
+1. Line Plot
+Shows trend of values across rows
+Example: Salary increasing with experience
+
+Output: A line graph connecting data points
+
+2. Bar Chart
+Compares values of different rows
+Example: Salary of first 5 employees
+
+Output: Vertical bars representing values
+
+3. Histogram
+Shows frequency distribution
+Example: How many employees fall in salary ranges
+
+Output: Bars showing frequency of intervals
+
+4. Scatter Plot
+Shows relationship between two variables
+Example: Experience vs Salary
+
+Output: Dots showing correlation pattern
